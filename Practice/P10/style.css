@@ -1,0 +1,196 @@
+/* =========================================================
+   YOU WRITE ALL THE CSS
+   This file only has short notes. Fill every block yourself.
+   Look at preview.png while you work.
+   ========================================================= */
+
+/* =========================================================
+   RESET
+   Start clean so spacing is easier to control.
+   ========================================================= */
+* {
+  /* box-sizing, margin, padding */
+  margin: 0;
+}
+
+/* =========================================================
+   BASE STYLES
+   Make the page look nice first. Then do layout.
+   ========================================================= */
+
+/*
+  body
+  - Red Hat Display font
+  - dark background #12141F
+  - center the card on the page
+*/
+
+body {
+  /* write base styles here */
+  background-color: #12141F ;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "red hat display", sans-serif;
+}
+
+/*
+  .card
+  - dark card #1C2033
+  - rounded corners (~20px)
+  - soft shadow
+  - max-width around 450px
+  - overflow: hidden so the hero image clips to the top corners
+*/
+
+main {
+  /* write card styles here */
+  background-color: #1C2033;
+  color: #F4F6FF;
+  border-radius: 20px;
+  /* margin: 50%; */
+  max-width: 450px;
+  box-shadow: 0 40px 60px -20px rgba(0, 0, 0, 0.45);
+  
+}
+
+/*
+  .hero img
+  - use img/Business solution-rafiki.svg in HTML
+  - width: 100%
+  - height around 220px
+  - object-fit: contain
+  - display: block
+*/
+
+.img1 {
+  /* write hero image styles here */
+  height: 170px;
+  display: block;
+  object-fit: contain;
+  width: 100%;
+  padding-bottom: 24px;
+  
+}
+
+/*
+  .content
+  - padding around the text, plan, and buttons
+  - center the title + paragraph
+*/
+
+.content {
+  /* write content padding here */
+}
+
+/*
+  h1
+  - light text #F4F6FF
+  - bold
+*/
+
+h1 {
+  /* write title styles here */
+  color: #F4F6FF;
+  font-size: 24px;
+  font-weight: 900;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 18px;
+}
+
+.summary p{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/*
+  .intro
+  - muted gray #9AA3C4
+  - smaller text, line-height so it wraps nicely
+*/
+
+.intro {
+  /* write intro text styles here */
+}
+
+/*
+  .plan
+  - darker box #262B42
+  - rounded corners
+  - flex: icon + details on the left, Change on the right
+*/
+
+.plan {
+  /* write plan row styles here */
+}
+
+.plan-icon {
+  /* round dark circle #343B5C with the music icon */
+}
+
+.plan a {
+  /* soft purple #AAB4FF, underlined */
+}
+
+/*
+  .pay
+  - purple background #5B6CFF
+  - white text
+  - full width
+  - rounded pill
+  - soft purple shadow
+*/
+
+.pay {
+  /* write payment button styles here */
+}
+
+/*
+  .cancel
+  - muted gray text
+  - no underline
+  - centered under the button
+*/
+
+.cancel {
+  /* write cancel link styles here */
+}
+
+/* =========================================================
+   YOUR TURN: Layout (Flex)
+   ========================================================= */
+
+/*
+  1. body
+     - display: flex
+     - align-items: center
+     - justify-content: center
+     - min-height: 100vh
+
+  2. .plan
+     - display: flex
+     - align-items: center
+     - justify-content: space-between
+
+  3. .plan-info (name + price)
+     - stack the two lines
+*/
+
+.plan-info {
+  /* write plan name + price styles here */
+}
+
+/* =========================================================
+   YOUR TURN: Extra polish
+   ========================================================= */
+
+/*
+  Optional:
+  - hover: darker button, Change link not underlined
+  - on very small screens, a little less padding
+*/

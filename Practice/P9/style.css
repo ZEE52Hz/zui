@@ -1,0 +1,309 @@
+/* =========================================================
+   YOU WRITE ALL THE CSS
+   This file only has short notes. Fill every block yourself.
+
+   Mobile first:
+   1. Build the phone layout first (look at preview-mobile.png)
+   2. Then add desktop changes with min-width (preview-desktop.png)
+   ========================================================= */
+
+/* =========================================================
+   RESET
+   Start clean so spacing is easier to control.
+   ========================================================= */
+* {
+  /* box-sizing, margin, padding */
+  margin: 0;
+}
+
+/* =========================================================
+   BASE STYLES = PHONE FIRST
+   Write the stacked mobile layout here.
+   ========================================================= */
+
+/*
+  body
+  - Hanken Grotesk font
+  - pale blue background #ECF2FF
+*/
+
+body {
+  /* write base styles here */
+  background-color: #ECF2FF;
+  color: black;
+  font-family: "Hanken Grotesk", sans-serif;
+}
+
+/*
+  .card (phone)
+  - white background
+  - full width
+  - ONE column (result on top, summary below)
+*/
+
+.card {
+  /* write phone card styles here */
+  background-color: white;
+  border-radius: 35px;
+}
+
+/* =========================================================
+   RESULT PANEL (TOP ON PHONE)
+   ========================================================= */
+
+/*
+  .result
+  - purple gradient background (#7857FF → #2E2BE9)
+  - bottom corners rounded
+  - center the text
+  - white / soft lavender text
+*/
+
+.top-section {
+  /* write result panel styles here */
+  background: linear-gradient(180deg, #7857FF 0%, #2E2BE9 100%);
+  border-bottom-left-radius: 35px;
+  border-bottom-right-radius: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+.top-section h1{
+  color: #CAC9FF;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+/*
+  .score
+  - round circle
+  - darker purple gradient
+  - big white number (76)
+  - smaller "of 100" under it
+*/
+
+.score {
+  /* write score circle styles here */
+  background: linear-gradient(180deg, #4E21CA 0%, rgba(36, 33, 202, 0) 100%);
+  border-radius: 100%;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+.score h1{
+  color: #ffffff;
+  font-size: 50px;
+  margin-bottom: 5px;
+}
+.score p{
+  color: #CAC9FF;
+}
+.great{
+  color: white;
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.great p{
+  color: #CAC9FF;
+}
+/*
+  .result h2 / .result p
+  - "Great" is bold white
+  - paragraph is softer light purple
+*/
+
+/* =========================================================
+   SUMMARY PANEL (BOTTOM ON PHONE)
+   ========================================================= */
+
+/*
+  .summary
+  - padding
+  - dark title "Summary"
+*/
+.bottom-section{
+  padding: 20px;
+flex-direction: column;
+display: flex;
+gap: 15px;
+}
+.summary {
+  /* write summary panel styles here */
+  color: black;
+  font-size: 22px;
+}
+.type{
+  font-weight: 800;
+}
+.items{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 20px;
+}
+.reaction{
+  background-color: rgba(255, 85, 85, 0.08);
+  color: #FF5555;
+  
+}
+.memory{
+background-color:rgba(255, 178, 30, 0.08) ;
+color: #FFB21E;
+
+}
+.verbal{
+  background-color: rgba(0, 189, 145, 0.08);
+  color: #00BD91;
+ 
+}
+.visual{
+background-color: rgba(17, 37, 212, 0.08);
+color: #1125D4;
+
+}
+/*
+  .rows / .row
+  - stack the 4 category rows
+  - each row: flex, space between icon+name and score
+  - rounded corners + padding
+  - pale tinted background (use a light version of each color)
+*/
+.num2{
+  color: #303B59;
+  font-size: 18px;
+
+  
+  
+}
+.rows {
+  /* write rows list styles here */
+}
+
+.row {
+  /* write one row styles here */
+}
+
+.row.reaction {
+  /* light red background + red name */
+  
+}
+
+.row.memory {
+  /* light yellow background + yellow name */
+}
+
+.row.verbal {
+  /* light green background + green name */
+}
+
+.row.visual {
+  /* light blue background + blue name */
+}
+
+/*
+  .row .label
+  - icon + category name side by side (flex + gap)
+*/
+
+.label {
+  /* write label styles here */
+}
+
+/*
+  .row .points
+  - dark bold score number
+  - lighter gray "/ 100"
+*/
+
+.points {
+  /* write score text styles here */
+}
+
+/*
+  button
+  - dark navy background #303B59
+  - white text
+  - full width
+  - pill shape (very big border-radius)
+*/
+
+button {
+  /* write button styles here */
+  border: none;
+  border-radius: 30px;
+  padding: 16px 18px;
+  width: 100%;
+  background-color: #303B59;
+  color: #ffffff;
+}
+
+/* =========================================================
+   YOUR TURN: Phone layout helpers
+   ========================================================= */
+
+/*
+  1. .result
+     - display: flex
+     - flex-direction: column
+     - align-items: center
+     - text-align: center
+
+  2. .summary
+     - display: flex
+     - flex-direction: column
+
+  3. .row / .label
+     - flex for left/right content
+*/
+
+/* =========================================================
+   YOUR TURN: Desktop
+   After phone looks good, add wider-screen changes.
+   Look at preview-desktop.png
+   ========================================================= */
+
+/*
+  Desktop (min-width: 700px):
+  - center the card on the page
+  - card: 2 columns (result | summary)
+  - card: rounded corners + soft shadow
+  - result: round all corners, a bit more padding
+  - bigger score circle / title sizes if you want
+*/
+
+@media (min-width: 700px) {
+  /* desktop styles here */
+  body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20vh;
+  }
+.card{
+  display: flex;
+  flex-direction: row;
+max-width: 700px;
+min-width:auto;
+color: #ffff;
+}
+.top-section{
+  border-radius: 35px;
+}
+.bottom-section{
+  min-width: 300px;
+  border-top-right-radius: 35px;
+  border-bottom-right-radius: 35px;
+  background-color: white;
+  padding: 38px;
+}
+}

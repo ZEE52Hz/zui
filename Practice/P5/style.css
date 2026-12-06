@@ -1,0 +1,214 @@
+/* =========================================================
+   YOU WRITE ALL THE CSS
+   This file only has short notes. Fill every block yourself.
+   Look at preview.png while you work.
+   ========================================================= */
+
+/* =========================================================
+   RESET
+   Start clean so spacing is easier to control.
+   ========================================================= */
+* {
+  /* box-sizing, margin, padding */
+}
+
+/* =========================================================
+   BASE STYLES
+   Make the page look nice first. Then do layout.
+   ========================================================= */
+
+/*
+  body
+  - Poppins font
+  - dark background #36384D
+  - center the card on the page
+*/
+
+body {
+  /* write base styles here */
+  background-color: #36384D;
+  font-family: poppins, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  
+}
+
+/*
+  .card
+  - white background
+  - big rounded corners
+  - padding
+  - max width so it does not stretch too wide
+*/
+
+.card {
+  /* write card styles here */
+  background-color: #ffffff;
+  border-radius: 28px;
+  padding: 26px;
+  max-width: 700px;
+  display: flex;
+  gap: 48px;
+}
+
+/*
+  h1
+  - dark color #242742
+  - big and bold
+*/
+.info{
+max-width: 50%;
+padding-bottom: 60px;
+padding-top: 20px;
+
+}
+h1 {
+  /* write title styles here */
+  font-size: 40px;
+}
+
+/*
+  .intro
+  - softer gray text #9294A0
+*/
+
+.intro {
+  /* write intro text styles here */
+}
+
+/*
+  .list li
+  - space between items
+  - orange circle check on the left
+  Hint: use flex + a small round span/div before the text
+*/
+
+ul {
+  /* write list styles here */
+padding: 0%;
+}
+
+li {
+  /* write list item styles here */
+  display: flex;
+  gap: 20px;
+
+}
+
+.check {
+  /* orange circle + white check */
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #ff6155;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+/*
+  form label, input, button
+  - label: small dark text
+  - input: border, padding, rounded corners
+  - button: dark background, white text, full width
+*/
+form{
+margin-bottom: 24px;
+
+}
+label {
+  /* write label styles here */
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  padding-bottom: 10px;
+}
+
+input {
+  /* write input styles here */
+  padding: 15px;
+  width: 90%;
+  border-radius: 8px;
+  border: #C4C4CD 1px solid;
+}
+
+button {
+  /* write button styles here */
+  background-color: #242742;
+  color: aliceblue;
+  border-radius: 5px;
+  border: #242742;
+  padding: 15px;
+  width: 100%;
+}
+
+/*
+  .art (the image)
+  - use img/illustration-desktop.png in HTML
+  - width: 100%
+  - rounded corners
+*/
+
+.art {
+  /* write image styles here */
+}
+
+/* =========================================================
+   YOUR TURN: Layout (Flex or Grid)
+   The card has two parts: content + art.
+   ========================================================= */
+
+/*
+  1. .card
+     Why: put left content and right image side by side.
+     - display: flex or grid
+     - gap between the two sides
+     - align items nicely
+
+  2. .content
+     Why: stack title, text, list, and form.
+     - padding
+     - max width for readable text
+
+  3. form
+     Why: label, input, button stacked with space.
+     - display: flex
+     - flex-direction: column
+     - gap
+*/
+
+.card {
+  /* also write the two-column layout here if you want */
+}
+
+.content {
+  /* write content styles here */
+}
+
+form {
+  /* write form layout here */
+}
+img{
+  border-radius: 15px;
+}
+/* =========================================================
+   YOUR TURN: Responsive
+   On small screens, stack the card.
+   ========================================================= */
+
+/*
+  Phone (max-width: 700px):
+  - card becomes one column
+  - art can sit on top or bottom
+  - less padding
+*/
+
+@media (max-width: 700px) {
+  /* phone styles here */
+}
