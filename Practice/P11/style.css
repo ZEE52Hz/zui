@@ -47,6 +47,8 @@ body {
   position: relative;
   height: 600px;
   max-width: 360px;
+  box-shadow:  0 20px 60px -30px #FF4FD8;
+
 }
 
 .poster-header p{
@@ -62,6 +64,7 @@ font-weight: 600;
   font-size: 84px;
   line-height: 0.8;
   letter-spacing: 0.01em;
+  padding-bottom: 12px;
 }
 /*
   .overline
@@ -82,6 +85,10 @@ font-weight: 600;
   left: 300px;
 }
 .overline {
+  color: #C9C3D6;
+  font-size: 16px;
+  line-height: 1.5;
+  padding-bottom: 23px;
 }
 
 /*
@@ -97,6 +104,8 @@ h1 {
 
 .tagline {
   /* soft text #C9C3D6 */
+ 
+
 }
 
 /*
@@ -106,9 +115,16 @@ h1 {
 */
 
 .meta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 16px;
 }
 
 .row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .row img {
@@ -121,4 +137,8 @@ h1 {
 
 .stage img {
   /* width 100%, display block, sit at the bottom */
+  width: 100%;
+  display: block;
+  position: absolute;
+  bottom: 0;
 }
