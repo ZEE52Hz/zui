@@ -41,13 +41,14 @@ body {
 
 .poster {
   /* write poster styles here */
+  background-color: #12081C;
    border: 1px solid  #FF4FD8;
   border-radius: 10px;
   padding: 24px;
   position: relative;
   height: 600px;
   max-width: 360px;
-  box-shadow:  0 20px 60px -30px #FF4FD8;
+  box-shadow:  0 20px 60px  rgba(255, 79, 216, 0.18);
 
 }
 
@@ -133,12 +134,24 @@ h1 {
 
 .cta {
   /* lime button #C8FF4D, dark text, flex icon + text */
+  background-color: #C8FF4D;
+  color: #07060B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 20px;
 }
 
-.stage img {
+.stage-img {
   /* width 100%, display block, sit at the bottom */
   width: 100%;
   display: block;
-  position: absolute;
+
   bottom: 0;
 }
