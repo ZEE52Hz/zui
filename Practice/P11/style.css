@@ -146,6 +146,12 @@ h1 {
   font-weight: 600;
   margin-top: 24px;
   margin-bottom: 20px;
+
+}
+.cta:hover {
+  /* background-color: #A6D93B; */
+  filter:brightness(1.1);
+
 }
 
 .stage-img {
