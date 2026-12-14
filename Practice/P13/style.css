@@ -1,0 +1,62 @@
+/*
+  Project 1 — Profile Card
+  Follow the steps below. Check colors/fonts in GUIDE.md
+*/
+
+/* Step 1: reset basic spacing
+   tip: set margin: 0 and box-sizing: border-box on *
+*/
+
+/* Step 2: style the page background
+   - soft green gradient: #E8F3EF → #D4E8E0
+   - center the card with flexbox on body
+   - min-height: 100vh
+   - font-family: Poppins (or system fallback)
+*/
+
+/* Step 3: style .card
+   - background: #FFFFFF
+   - width: about 320px
+   - padding: about 2rem
+   - border-radius: 16px–24px
+   - soft shadow using rgba(31, 42, 46, 0.12)
+   - text-align: center
+*/
+
+/* Step 4: style .avatar
+   - width/height: about 96px
+   - border-radius: 50%
+   - object-fit: cover
+   - margin-bottom for spacing
+*/
+
+/* Step 5: style the name (h1)
+   - color: #1F2A2E
+   - font-size: about 1.5rem
+   - font-weight: 700
+   - small margin
+*/
+
+/* Step 6: style .role
+   - color: #6B7C83
+   - font-size: about 0.95rem
+*/
+
+/* Step 7: style .bio
+   - color: #6B7C83
+   - font-size: about 0.9rem
+   - line-height: 1.7
+*/
+
+/* Step 8: style .socials
+   - display: flex
+   - justify-content: center
+   - gap between icons
+*/
+
+/* Step 9: style social links / icons
+   - make icons a consistent size (24px)
+   - optional hover: tint with accent #2A9D8F
+*/
+
+/* Step 10: compare with preview.jpg and adjust spacing */

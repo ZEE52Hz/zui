@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Sara Ahmed avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7BC4B8"/>
+      <stop offset="100%" stop-color="#2A9D8F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="120" fill="url(#bg)"/>
+  <circle cx="120" cy="96" r="42" fill="#F4EDE4"/>
+  <path d="M48 210c18-42 48-64 72-64s54 22 72 64" fill="#F4EDE4"/>
+  <path d="M78 88c8-28 28-44 42-44s34 16 42 44c-10-8-24-12-42-12s-32 4-42 12z" fill="#2F3A3E"/>
+</svg>
