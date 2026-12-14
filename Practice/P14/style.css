@@ -1,0 +1,119 @@
+/* =========================================================
+   YOU WRITE ALL THE CSS
+   This file only has short notes. Fill every block yourself.
+   Look at preview.png while you work.
+   ========================================================= */
+
+* {
+  /* box-sizing, margin, padding */
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/*
+  body
+  - Outfit font
+  - page color #071614
+  - center the card
+*/
+
+body {
+  /* write base styles here */
+  font-family: Outfit, sans-serif;
+  background-color: #071614;
+  color: #B7CBC4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  
+}
+
+/*
+  .card
+  - background #12352F
+  - max-width ~380px
+  - rounded corners
+  - 2px border #7DFFC7
+  - overflow hidden for the top art
+*/
+
+.card {
+  /* write card styles here */
+  background: #12352F;
+  max-width: 380px;
+  border-radius: 20px;
+  border: 2px solid #7DFFC7;
+  overflow: hidden;
+}
+.content{
+  padding: 20px;
+}
+.ingredients, .steps {
+  line-height: 2;
+}
+ul, ol {
+  padding: 20px;
+}
+h3{
+  color: #B8F25A;
+  font-size: 1.2rem;
+  font-family: Sora, sans-serif;
+}
+.art img {
+  /* width 100%, display block */
+}
+
+/*
+  .overline
+  - lime #B8F25A
+  - letter-spacing, uppercase, small
+*/
+
+.overline {
+}
+
+/*
+  h1 / .title
+  - Sora
+  - large
+  - mint #7DFFC7
+*/
+
+h1 {
+}
+
+/*
+  .meta .chip
+  - display: flex
+  - icon + label
+  - soft panel #0E2A25
+*/
+
+.meta {
+}
+
+.pill {
+}
+
+.chip img {
+  /* width ~18px */
+}
+
+.section {
+  /* padding + spacing between ingredients / steps */
+}
+
+.section h2 {
+  /* small label, lime or mint */
+}
+
+ul,
+ol {
+  /* readable line height, left padding */
+}
+
+li {
+  /* soft text #B7CBC4, gap between items */
+}
