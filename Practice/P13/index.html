@@ -4,8 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Step 1: add a page title, e.g. Sara Ahmed | Profile -->
-    <title></title>
+    <title>Sara Ahmed | Profile</title>
     <!-- Step 2: optional — add Poppins from Google Fonts (see GUIDE.md) -->
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -13,7 +14,23 @@
       Step 3: create a wrapper for the card
       Example idea: <article class="card"> ... </article>
     -->
+    <main class="card">
+<div class="avatar-container">
+  <img src="assets/1d7f16fadc926913e005e62a012d4344.jpg" alt="Sara Ahmed" class="avatar" />
+</div>
+<div class="info">
+  <h1>Sara Ahmed</h1>
+  <p class="role">UI Designer</p>
+  <p class="bio">Sara is a passionate UI designer with a keen eye for detail and a love for creating intuitive user experiences.</p>
+</div>
+<div class="socials">
+  <a href="#"><img src="assets/icon-github.svg" alt="GitHub" /></a>
+  <a href="#"><img src="assets/icon-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="#"><img src="assets/icon-email.svg" alt="Email" /></a>
+</div>
 
+<hr> <div class="dot"></div></hr>
+    </main>
     <!--
       Step 4: inside the card, add the avatar image
       src="assets/avatar.svg"
