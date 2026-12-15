@@ -1,0 +1,138 @@
+/*
+  Project 2 — Cafe Landing Page
+  Follow the steps below. Check colors/fonts in GUIDE.md
+*/
+*{
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+}
+body {
+color: #F5E6D3;
+   font-family: 'Playfair Display', sans-serif;
+}
+.bg {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   z-index: -1;
+filter: brightness(0.5) blur(2px);
+}
+h2{
+   font-size: 3rem;
+   font-weight: 400;
+}
+.navbar{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 2rem 5rem;
+}
+nav {
+   display: flex;
+   gap: 2rem;
+}
+nav a{
+   color: #F5E6D3;
+   text-decoration: none;
+   font-family: 'Poppins', sans-serif;
+   border-bottom: 2px solid transparent;
+}
+nav a:hover{
+   color: #F5E6D3;
+   border-bottom: 2px solid #F5E6D3;
+}
+.hero{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   min-height: 70vh;
+gap: 26px;
+}
+h1{
+   font-family: 'Playfair Display', sans-serif;
+   font-size: 9rem;
+   font-weight: 400;
+   display: flex;
+   justify-content: center;
+   text-align: center;
+   
+}
+p{
+   font-family: 'poppins', sans-serif;
+   font-size: 36px;
+   
+}
+.btn{
+    font-family: 'poppins', sans-serif;
+    background-color: #F5E6D3;
+    padding: 0.8rem 2.5rem;
+    border-radius: 5px;
+    color:  #5C4033;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+}
+/* Step 1: basic reset
+   margin: 0; box-sizing: border-box;
+*/
+
+/* Step 2: body defaults
+   - font-family: Poppins
+   - color: #F5E6D3
+*/
+
+/* Step 3: style .site-header
+   - position over the hero (absolute or sticky)
+   - display: flex; justify-content: space-between; align-items: center
+   - padding on the sides
+   - logo + nav links in cream/white
+*/
+
+/* Step 4: style the logo row
+   - flex with a small gap
+   - logo-mark about 40px
+*/
+
+/* Step 5: style nav links
+   - no underline
+   - gap between links
+   - soft hover effect
+*/
+
+/* Step 6: style .hero as a full-bleed section
+   - min-height: 100vh
+   - background-image: url("assets/hero-bg.svg")
+   - background-size: cover
+   - background-position: center
+   - add a dark overlay (pseudo-element or extra layer): rgba(40, 24, 16, 0.45)
+   - flex center the content
+   - text-align: center
+*/
+
+/* Step 7: style the hero h1
+   - font-family: Playfair Display
+   - large size (3rem–4rem)
+   - color: #FFFFFF
+*/
+
+/* Step 8: style the supporting sentence
+   - color: rgba(245, 230, 211, 0.9)
+   - max-width so it does not stretch too wide
+*/
+
+/* Step 9: style .btn
+   - background: #F5E6D3
+   - color: #5C4033
+   - padding + border-radius
+   - font-weight: 500–700
+   - hover: slightly brighter or lifted
+*/
+
+/* Step 10: on smaller screens, reduce title size and nav spacing */
+
+/* Step 11: compare with preview.jpg */
