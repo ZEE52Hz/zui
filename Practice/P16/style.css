@@ -1,0 +1,140 @@
+/*
+  Project 3 — Product Card
+  Follow the steps below. Check colors/fonts in GUIDE.md
+*/
+
+
+/* Step 1: basic reset
+   * { margin: 0; box-sizing: border-box; }
+*/
+*{
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+}
+
+/* Step 2: body layout
+   - background: #ECEAE6
+   - min-height: 100vh
+   - flex center the card
+   - font-family: Poppins
+   - color: #2B2B2B
+*/
+body{
+   background-color:  #ECEAE6;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   color:  #2B2B2B;
+}
+
+/* Step 3: style .product-card
+   - background: #FFFFFF
+   - width: 300px–340px
+   - border-radius
+   - soft shadow
+   - overflow: hidden (so image corners match the card)
+*/
+main{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   width: 500px;
+   border-radius: 18px;
+   box-shadow:  40px 40px 70px  rgba(3, 3, 3, 0.336);
+background-color:  #FFFFFF;
+}
+/* Step 4: style .media
+   - background: #F3EEE6
+   - make the image fill the top area
+*/
+img{
+   width: 100%;
+   height: 45vh;
+   object-fit: cover;
+
+}
+.img{
+   position: relative;
+   overflow: hidden;
+    width: 100%;
+}
+/* Step 5: style the product image
+   - width: 100%
+   - display: block
+*/
+
+/* Step 6: add padding for the text block under the image
+   tip: wrap text+button in .content, or pad h2/p/button carefully
+*/
+.text{
+   font-family: 'poppins';
+   padding: 20px;
+   
+   width: 100%;
+}
+.text .info{
+display: flex;
+   flex-direction: column;
+   /* gap: 10px; */
+}
+/* Step 7: style the product name (h2)
+   - font-size: about 1.25rem
+   - font-weight: 700
+*/
+h1{
+   font-size: 30px;
+   font-weight: 600;
+   
+}
+/* Step 8: style .price
+   - color: #1B7A4E
+   - font-weight: 700
+   - font-size: about 1.1rem
+*/
+h2{
+   color: #105032;
+   font-weight: 600;
+   font-size: 2.1rem;
+}
+/* Step 9: style .desc
+   - color: #7A7A7A
+   - font-size: about 0.9rem
+   - line-height: comfortable
+*/
+p{
+   color: #464545;
+   font-size: 1.2rem;
+   margin-bottom: 10px;
+}
+/* Step 10: style the button
+   - width: 100%
+   - background: #2B2B2B
+   - color: #FFFFFF
+   - padding
+   - border: none
+   - border-radius
+   - font-weight: 600
+   - cursor: pointer
+*/
+a{
+   background-color: #2B2B2B;
+   color: #FFFFFF;
+   width: 100%;
+   padding: 10px;
+   display: flex;
+   justify-content: center;
+   text-decoration: none;
+   font-size: 24px;
+   border-radius: 10px;
+   margin-bottom: 10px;
+}
+a :hover{
+
+}
+/* Step 11: button hover
+   - slightly lighter background or translateY(-2px)
+*/
+
+/* Step 12: compare with preview.jpg and refine spacing */
