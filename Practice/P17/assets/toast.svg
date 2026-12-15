@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420" role="img" aria-label="Avocado toast bowl">
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E2A24" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1E2A24" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+  <rect width="680" height="420" fill="#E7E0D4"/>
+  <ellipse cx="340" cy="250" rx="210" ry="120" fill="#C9B79A"/>
+  <ellipse cx="340" cy="236" rx="180" ry="96" fill="#F4E6CF"/>
+  <path d="M250 210c20-40 70-60 100-30 18 18 10 48-8 62-34 26-78 12-92-32z" fill="#6FA37A"/>
+  <path d="M360 198c28-36 78-42 100-8 16 24 2 54-22 66-40 20-84 0-78-58z" fill="#5F946C"/>
+  <circle cx="300" cy="220" r="18" fill="#F0D27A"/>
+  <circle cx="410" cy="214" r="16" fill="#E8C96A"/>
+  <circle cx="340" cy="188" r="7" fill="#D4553A"/>
+  <circle cx="372" cy="248" r="5" fill="#D4553A"/>
+  <circle cx="286" cy="252" r="4" fill="#D4553A"/>
+  <rect width="680" height="420" fill="url(#shade)"/>
+</svg>
