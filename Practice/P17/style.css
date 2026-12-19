@@ -21,8 +21,12 @@
 body{
    background:linear-gradient(135deg, #EEF4EF, #F7F3EB);
     background-repeat: no-repeat;
-
-    
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+    font-family: 'Manrope', sans-serif;
+    color: #1E2A24;
 }
 /* Step 3: style .recipe-card
    - background: #FFFFFF
@@ -31,47 +35,104 @@ body{
    - soft shadow: rgba(30, 42, 36, 0.12)
    - overflow: hidden
 */
-
+main{
+   background:  #FFFFFF;
+   width: 600px;
+   border-radius: 20px;
+   box-shadow: 0 40px 40px 20px rgba(30, 42, 36, 0.12);
+   overflow: hidden;
+   padding: 1.25rem;
+   
+}
+.countent{
+   display: flex;
+   flex-direction: column;
+   gap: 28px;
+}
 /* Step 4: style .photo
    - width: 100%
    - display: block
    - keep it edge-to-edge at the top of the card
 */
+.cpt{
+   /* width: 300px;
+   height: 300px; */
+   width: 100%;
+   display: block;
+   border-radius: 18px;
+   margin-bottom: 20px;
+}
 
 /* Step 5: add padding for the content under the photo
    tip: wrap label/title/desc/meta/button in .content { padding: 1.25rem; }
 */
-
+.info{
+   display: flex;
+   flex-direction: column;
+   gap: 16px;
+}
 /* Step 6: style .label
    - color: #3F7A5A
    - smaller uppercase or medium weight text
 */
-
+h6{
+   color:  #3F7A5A;
+   font-size: 20px;
+   font-weight: 280px;
+}
 /* Step 7: style the title (h1)
    - font-family: Fraunces
    - about 1.6rem
    - font-weight: 700
 */
-
+h1{
+   font-family: 'Fraunces', sans-serif;
+   font-size: 2.6rem;
+   font-weight: 700;
+}
 /* Step 8: style .desc
    - color: #6B776F
    - about 0.92rem
    - line-height: 1.6–1.7
 */
-
+.info p{
+   color:  #6B776F;
+   font-size: 1.2rem;
+   line-height: 1.6;
+   font-weight: 200;
+   font-weight: 600;
+}
 /* Step 9: style .meta
    - display: flex
    - justify-content: space-between
    - margin above/below
 */
+.levels{
+   display: flex;
+   justify-content: space-between;
 
+
+}
 /* Step 10: style .meta-item
    - display: flex
    - align-items: center
    - gap between icon and text
    - smaller text color #6B776F
 */
-
+.level{
+   display: flex;
+   flex-direction: ;
+   align-items: center;
+   gap: 12px;
+   font-size: 16px;
+}
+.levelfirstp{
+   font-weight: 800;
+   font-size: 20px;
+}
+.icon{
+   width: 50px;
+}
 /* Step 11: style the button
    - width: 100%
    - background: #1E2A24
@@ -81,9 +142,23 @@ body{
    - border-radius
    - font-weight: 600
 */
-
+a{
+   width: 100%;
+   background: #1E2A24;
+   color: #FFFFFF;
+   padding: 20px 195px;
+   border-radius: 18px;
+   font-weight: 600;
+   text-decoration: none;
+   font-size: 28px;
+}
 /* Step 12: button hover
    - slightly lift or lighten
 */
+a{
+   transform: tra;
+}
+a :hover{
 
+}
 /* Step 13: compare with preview.jpg — keep all visible text in English */
