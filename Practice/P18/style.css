@@ -8,6 +8,7 @@
   --coral: #FF6B6B;
   --line: #24324A;
   --radius: 14px;
+  --hover: #5AD0FF;
 }
 * {
   box-sizing: border-box;
@@ -50,8 +51,8 @@ body {
   font-weight: 700;
   padding: 10px 16px;
   border-radius: 999px;
-  background: var(--bg);
-  color:var(--text);
+  background: var(--accent);
+  color: black;
 }
 
 h1 {
@@ -87,7 +88,7 @@ h1 {
 
 .card:hover {
   transform: translateY(-6px);
-  border-color: var(--accent);
+  border-color: var(--hover);
 }
 
 .card img {
@@ -195,11 +196,12 @@ h1 {
 
 .theme-day {
   /* override the same names */
-  --bg: #b5bbc0;
-  --card: #FFFFFF;
+  --bg: #f9f9fa;
+  --card: #5170a0;
   --text: #152033;
   --muted: #5C6B84;
-  --accent: #d91fe0;
+  --accent: #5AD0FF;
   --coral: #E45757;
   --line: #D5DEEC;
+  --hover:  #24324A;
 }
