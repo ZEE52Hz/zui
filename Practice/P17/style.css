@@ -157,12 +157,13 @@ a{
    - slightly lift or lighten
 */
 a{
-   transition: transform 1 ease, box-shadow 1 ease-in, border 1 ease-in-out;
+   transition: transform 1 ease-in-out, box-shadow 1 ease-in, border 1 ease-in-out;
 }
 
 a:hover{
  transform: translateY(-8px);
- border: 5px solid #ac4141;
+ border: 5px solid #7aac41;
  box-shadow: 0 18px 40px hsl(147, 32%, 36%);
+ transition-behavior: unset;
 }
 /* Step 13: compare with preview.jpg — keep all visible text in English */
