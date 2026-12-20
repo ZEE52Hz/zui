@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pulse Merch</title>
+    <title>Lumen Radio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -14,45 +14,46 @@
   </head>
   <body>
     <header class="top">
-      <p class="logo">Pulse Merch</p>
-      <nav class="links">
-        <a href="#">Shop</a>
-        <a href="#">Tour</a>
-        <a href="#">Contact</a>
-      </nav>
+      <p class="logo">Lumen Radio</p>
+      <button type="button" class="theme-btn" id="themeToggle">Day / Night</button>
     </header>
 
     <main>
-      <h1>Stickers for the show</h1>
-      <p class="intro">Hover a card, the button, and the links.</p>
+      <h1>Tonight’s signal</h1>
+      <p class="intro">Wire the colors with CSS variables. Then flip the theme.</p>
 
       <section class="grid">
         <article class="card">
-          <div class="thumb">
-            <img src="img/sticker-bolt.svg" alt="" />
-          </div>
-          <h2>Bolt pack</h2>
-          <p>Rs 400</p>
+          <img src="img/icon-wave.svg" alt="" />
+          <h2>Late Signal</h2>
+          <p>Ambient · 48 min</p>
         </article>
 
         <article class="card">
-          <div class="thumb">
-            <img src="img/sticker-star.svg" alt="" />
-          </div>
-          <h2>Star pack</h2>
-          <p>Rs 350</p>
-        </article>
-
-        <article class="card">
-          <div class="thumb">
-            <img src="img/sticker-heart.svg" alt="" />
-          </div>
-          <h2>Heart pack</h2>
-          <p>Rs 350</p>
+          <img src="img/icon-disc.svg" alt="" />
+          <h2>Harbor Frequency</h2>
+          <p>Live set · 62 min</p>
         </article>
       </section>
 
-      <a class="btn" href="#">Shop all stickers</a>
+      <article class="player">
+        <img src="img/icon-disc.svg" alt="" />
+        <div class="meta">
+          <p class="eyebrow">Now playing</p>
+          <h2>Harbor Frequency</h2>
+          <p>DJ Mina · Karachi</p>
+        </div>
+        <a class="play" href="#">
+          <img src="img/icon-play.svg" alt="" />
+          Play
+        </a>
+      </article>
     </main>
+
+    <script>
+      document.getElementById("themeToggle").addEventListener("click", () => {
+        document.body.classList.toggle("theme-day");
+      });
+    </script>
   </body>
 </html>

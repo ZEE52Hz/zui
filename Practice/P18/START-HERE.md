@@ -1,22 +1,20 @@
-# Pulse Merch — Hover homework
+# Lumen Radio — Variables homework
 
-HTML is done. You only finish hover + transition in `style.css`.
+HTML is done. You only finish the CSS variables in `style.css`.
 
 ## Files
 
 - `index.html` (ready)
 - `style.css` (fill `YOUR TURN`)
-- `img/sticker-bolt.svg`
-- `img/sticker-star.svg`
-- `img/sticker-heart.svg`
+- `img/icon-wave.svg`
+- `img/icon-disc.svg`
+- `img/icon-play.svg`
 
 ## Do these
 
-1. Cards lift and glow on hover
-2. Sticker image grows a little
-3. Button turns lime and moves up 2px
-4. Nav links change color (underline extra if you want)
+1. Create tokens on `:root` (`--bg`, `--card`, `--text`, `--muted`, `--accent`, `--coral`, `--line`, `--radius`)
+2. Replace hard colors with `var(...)`
+3. Add `.theme-day` with a light set of the same names
+4. Keep the play button using `var(--accent)`
 
-Use `0.25s ease`. Put `transition` on the **normal** class, not only `:hover`.
-
-Open `index.html` and hover. If it snaps, you forgot `transition`.
+Open `index.html` and click **Day / Night**. If nothing changes, your theme class is missing or not overriding the same variable names.

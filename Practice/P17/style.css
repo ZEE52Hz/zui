@@ -121,7 +121,6 @@ h1{
 */
 .level{
    display: flex;
-   flex-direction: ;
    align-items: center;
    gap: 12px;
    font-size: 16px;
@@ -152,13 +151,18 @@ a{
    text-decoration: none;
    font-size: 28px;
 }
+   
+
 /* Step 12: button hover
    - slightly lift or lighten
 */
 a{
-   transform: tra;
+   transition: transform 1 ease, box-shadow 1 ease-in, border 1 ease-in-out;
 }
-a :hover{
 
+a:hover{
+ transform: translateY(-8px);
+ border: 5px solid #ac4141;
+ box-shadow: 0 18px 40px hsl(147, 32%, 36%);
 }
 /* Step 13: compare with preview.jpg — keep all visible text in English */

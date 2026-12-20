@@ -4,17 +4,19 @@
   padding: 0;
 }
 
+/*
+  Layout is ready. Colors below are temporary hard values.
+  Your job: move them into variables.
+*/
+
 body {
   font-family: Outfit, sans-serif;
-  background: #0e1117;
-  color: #eef1f8;
+  background: #0b1220;
+  color: #eef4ff;
   max-width: 860px;
   margin: 0 auto;
   padding: 28px 20px 64px;
-}
-
-a {
-  color: inherit;
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
 .top {
@@ -27,18 +29,18 @@ a {
 
 .logo {
   font-weight: 700;
-  color: #b8ff5c;
+  color: #5ad0ff;
 }
 
-.links {
-  display: flex;
-  gap: 20px;
-}
-
-.links a {
-  text-decoration: none;
-  font-weight: 600;
-  padding-bottom: 4px;
+.theme-btn {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #5ad0ff;
+  color: #041018;
 }
 
 h1 {
@@ -47,7 +49,7 @@ h1 {
 }
 
 .intro {
-  color: #9aa3b8;
+  color: #8fa0bc;
   margin-bottom: 28px;
 }
 
@@ -55,34 +57,31 @@ h1 {
   display: grid;
   grid-template-columns: 1fr;
   gap: 16px;
-  margin-bottom: 28px;
+  margin-bottom: 20px;
 }
 
 @media (min-width: 700px) {
   .grid {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 
 .card {
-  background: #171c27;
-  border: 1px solid #2a3142;
-  border-radius: 16px;
+  background: #152033;
+  border: 1px solid #24324a;
+  border-radius: 14px;
   padding: 20px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
-.thumb {
-  background: #12161f;
-  border-radius: 12px;
-  height: 140px;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  margin-bottom: 14px;
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #5ad0ff;
 }
 
-.thumb img {
-  width: 80px;
+.card img {
+  width: 64px;
+  margin-bottom: 12px;
 }
 
 .card h2 {
@@ -90,85 +89,101 @@ h1 {
 }
 
 .card p {
-  color: #9aa3b8;
+  color: #8fa0bc;
   margin-top: 4px;
 }
 
-.btn {
-  display: inline-block;
-  background: #7c5cff;
-  color: #fff;
+.player {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  background: #152033;
+  border: 1px solid #24324a;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.player > img {
+  width: 56px;
+}
+
+.meta {
+  flex: 1;
+  min-width: 160px;
+}
+
+.eyebrow {
+  color: #ff6b6b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.meta p:last-child {
+  color: #8fa0bc;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #5ad0ff;
+  color: #041018;
   text-decoration: none;
   font-weight: 700;
-  padding: 12px 22px;
+  padding: 12px 18px;
   border-radius: 10px;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.play:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.play img {
+  width: 18px;
 }
 
 /* =========================================================
-   YOUR TURN — hover + transition
-   Put transition on the NORMAL styles.
-   Then change look in :hover.
+   YOUR TURN — CSS variables
+   1. Define tokens on :root
+   2. Swap hard colors above to var(--name)
+   3. Add .theme-day with light values for the SAME names
    ========================================================= */
 
 /*
-  1. .card
-     transition: transform, box-shadow, border-color (0.25s ease)
-
-  2. .card:hover
-     transform: translateY(-8px)
-     border-color: #7c5cff
-     box-shadow: 0 18px 40px rgba(124, 92, 255, 0.35)
+  Suggested night tokens:
+  --bg: #0B1220
+  --card: #152033
+  --text: #EEF4FF
+  --muted: #8FA0BC
+  --accent: #5AD0FF
+  --coral: #FF6B6B
+  --line: #24324A
+  --radius: 14px
 */
 
-.card {
-  /* add transition here */
-}
-
-.card:hover {
-  /* lift + glow */
+:root {
+  /* write tokens here */
 }
 
 /*
-  3. .thumb img
-     transition: transform 0.25s ease
-
-  4. .card:hover .thumb img
-     transform: scale(1.12)
+  Suggested day tokens:
+  --bg: #EEF3FA
+  --card: #FFFFFF
+  --text: #152033
+  --muted: #5C6B84
+  --accent: #1F7AE0
+  --coral: #E45757
+  --line: #D5DEEC
 */
 
-.thumb img {
-}
-
-.card:hover .thumb img {
-}
-
-/*
-  5. .btn
-     transition: background, transform (0.25s ease)
-
-  6. .btn:hover
-     background: #b8ff5c
-     color: #12141c
-     transform: translateY(-2px)
-*/
-
-.btn {
-}
-
-.btn:hover {
-}
-
-/*
-  7. .links a
-     background-image underline trick (see demo)
-     OR a simple color change is fine
-
-  8. .links a:hover
-     color: #b8ff5c
-*/
-
-.links a {
-}
-
-.links a:hover {
+.theme-day {
+  /* override the same names */
 }
