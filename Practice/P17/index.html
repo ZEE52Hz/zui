@@ -1,52 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Step 1: add a title, e.g. Avocado Toast Bowl -->
     <title>Avocado Toast Bowl</title>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <!-- Step 2: optional — add Fraunces + Manrope (see GUIDE.md) -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <script>document.getElementById("theme").addEventListener("click", ()=>{
+    document.body.classList.toggle("waheed")
+})</script>
+    <button class="dark" id="theme"><img src="/Practice/P17/assets/night-day.png" alt=""></button>
     <main>
       <div class="breakfast-img">
-        <img class="cpt" src ="/Practice/P17/assets/toast.svg" alt="">
+        <img class="cpt" src="/Practice/P17/assets/toast.svg" alt="" />
       </div>
       <section class="countent">
-      <div class="info">
-        <h6>Breakfast • 15 min</h6>
-        <h1>Avocado Toast Bowl</h1>
-        <p>Creamy avocado mashed with lemon and herbs on <br> crisp sourdough, topped with soft-boiled eggs.</p>
-      </div>
-      <hr>
-      <section class="levels">
-        <div class="level">
-          <img class="icon" src="/Practice/P17/assets/icon-clock.svg" alt="">
-          <div>
-          <p class="levelfirstp">15 min</p>
-          <p>TIME</p>
-          </div>
+        <div class="info">
+          <h6>Breakfast • 15 min</h6>
+          <h1>Avocado Toast Bowl</h1>
+          <p>
+            Creamy avocado mashed with lemon and herbs on <br />
+            crisp sourdough, topped with soft-boiled eggs.
+          </p>
         </div>
-        <div class="level">
-          <img class="icon" src="/Practice/P17/assets/icon-servings.svg" alt="">
-          <div>
-          <p class="levelfirstp">2</p>
-          <p>SERVINGS</p>
+        <hr />
+        <section class="levels">
+          <div class="level">
+            <img
+              class="icon"
+              src="/Practice/P17/assets/icon-clock.svg"
+              alt=""
+            />
+            <div>
+              <p class="levelfirstp">15 min</p>
+              <p>TIME</p>
+            </div>
           </div>
-        </div>
-        <div class="level">
-          <img class="icon" src="/Practice/P17/assets/icon-level.svg" alt="">
-          <div>
-          <p class="levelfirstp">Easy</p>
-          <p>DIFFICULTY</p>
+          <div class="level">
+            <img
+              class="icon"
+              src="/Practice/P17/assets/icon-servings.svg"
+              alt=""
+            />
+            <div>
+              <p class="levelfirstp">2</p>
+              <p>SERVINGS</p>
+            </div>
           </div>
-        </div>
-      </section>
-      <a href="#">Save Recipe</a>
+          <div class="level">
+            <img
+              class="icon"
+              src="/Practice/P17/assets/icon-level.svg"
+              alt=""
+            />
+            <div>
+              <p class="levelfirstp">Easy</p>
+              <p>DIFFICULTY</p>
+            </div>
+          </div>
+        </section>
+        <a href="#">Save Recipe</a>
       </section>
     </main>
+    
     <!--
       Step 3: create the recipe card wrapper
       <article class="recipe-card"> ... </article>

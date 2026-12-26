@@ -6,6 +6,26 @@
 /* Step 1: basic reset
    * { margin: 0; box-sizing: border-box; }
 */
+:root{
+   --border: #7aac41 ;
+   --shadow: hsl(147, 32%, 36%);
+   --primary-text: #1E2A24;
+   --text: #FFFFFF;
+   --secondary-text:  #6B776F;
+   --lable: #3F7A5A;
+   --softbg: linear-gradient(135deg, #EEF4EF, #F7F3EB);
+   --card-bg: #ffff;
+}
+.waheed{
+   --border: #d8aa2d ;
+   --shadow: hsl(281, 84%, 58%);
+   --primary-text: #0e6d3d;
+   --text: #9b6262;
+   --secondary-text:  #fdfdfd;
+   --lable: #98c5ac;
+   --softbg: linear-gradient(135deg, #14581f, #2c1f04);
+   --card-bg:#6e1515;
+}
 *{
    box-sizing: border-box;
    padding: 0;
@@ -19,14 +39,31 @@
    - color: #1E2A24
 */
 body{
-   background:linear-gradient(135deg, #EEF4EF, #F7F3EB);
+   /* position: relative; */
+   background:linear-gradient(135deg, var(--softbg));
     background-repeat: no-repeat;
 min-height: 100vh;
 display: flex;
 justify-content: center;
 align-items: center;
     font-family: 'Manrope', sans-serif;
-    color: #1E2A24;
+    color: var(--primary-text);
+    
+}
+.dark{
+   padding: 20px;
+   position: absolute;
+   border: none;
+   background: transparent;
+   top: 20px;
+   right: 20px;
+   z-index: 2;
+
+}
+.dark img{
+   width: 40px;
+
+
 }
 /* Step 3: style .recipe-card
    - background: #FFFFFF
@@ -36,7 +73,8 @@ align-items: center;
    - overflow: hidden
 */
 main{
-   background:  #FFFFFF;
+   position: relative;
+   background: var(--card-bg);
    width: 600px;
    border-radius: 20px;
    box-shadow: 0 40px 40px 20px rgba(30, 42, 36, 0.12);
@@ -76,7 +114,7 @@ main{
    - smaller uppercase or medium weight text
 */
 h6{
-   color:  #3F7A5A;
+   color: var(--lable);
    font-size: 20px;
    font-weight: 280px;
 }
@@ -96,7 +134,7 @@ h1{
    - line-height: 1.6–1.7
 */
 .info p{
-   color:  #6B776F;
+   color: var(--smalltext);
    font-size: 1.2rem;
    line-height: 1.6;
    font-weight: 200;
@@ -135,7 +173,7 @@ h1{
 /* Step 11: style the button
    - width: 100%
    - background: #1E2A24
-   - color: #FFFFFF
+   - color: var
    - padding
    - border: none
    - border-radius
@@ -143,8 +181,8 @@ h1{
 */
 a{
    width: 100%;
-   background: #1E2A24;
-   color: #FFFFFF;
+   background: var(--primary-text);
+   color: var(--text);
    padding: 20px 195px;
    border-radius: 18px;
    font-weight: 600;
@@ -162,8 +200,9 @@ a{
 
 a:hover{
  transform: translateY(-8px);
- border: 5px solid #7aac41;
+ border: 5px solid var(--border);
  box-shadow: 0 18px 40px hsl(147, 32%, 36%);
  transition-behavior: unset;
 }
+
 /* Step 13: compare with preview.jpg — keep all visible text in English */
