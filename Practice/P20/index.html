@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gate Pass</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <p class="logo">Gate Pass</p>
+      <h1>Hold a seat</h1>
+      <p class="intro">Fill the form. Every field has a label above it.</p>
+      <form class="form">
+        <div class="field">
+          <label for="">Guest name</label>
+          <input placeholder="مینا خان" type="text" />
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="">Email</label>
+            <input placeholder="mina@example.com" type="email" />
+          </div>
+          <div class="field">
+            <label for="">Seat</label>
+            <select name="" id="">
+              <option value="">2</option>
+              <option selected>3</option>
+              <option value="">4</option>
+            </select>
+          </div>
+        </div>
+<div>
+        <label for="note">Note</label>
+        <textarea
+          placeholder="درخواست آهنگ، نیاز های دسترسی..."
+          rows="4"
+          name="note"
+          id="note"
+        ></textarea> </div>
+        <label class="check" for="">
+          <input type="checkbox" /> Email this pass instead</label
+        >
+        <button class="btn" type="submit">Hold my spot</button>
+      </form>
+      <!--
+        YOUR TURN — build the Gate Pass form inside <form class="form">.
+
+        Fields to add (in this order):
+        1. Guest name  — text input, placeholder "مینا خان"
+        2. Email       — email input, placeholder "mina@example.com"
+        3. Seats       — select with 1, 2 (selected), 3, 4
+        4. Note        — textarea, 3 rows, placeholder "درخواست آهنگ، نیازهای دسترسی…"
+        5. Email opt-in — checkbox inside <label class="check">
+        6. Submit      — <button class="btn" type="submit">Hold my spot</button>
+
+        Layout hints:
+        - wrap each field in <div class="field">
+        - put Email + Seats inside <div class="row">
+        - every <label> needs a for="..." that matches the field id
+        - see START-HERE.md for the full checklist
+      -->
+      <form class="form"></form>
+    </main>
+  </body>
+</html>
