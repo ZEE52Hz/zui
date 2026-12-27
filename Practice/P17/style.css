@@ -1,0 +1,208 @@
+/*
+  Project 4 — Recipe Card (English)
+  Follow the steps below. Check colors/fonts in GUIDE.md
+*/
+
+/* Step 1: basic reset
+   * { margin: 0; box-sizing: border-box; }
+*/
+:root{
+   --border: #7aac41 ;
+   --shadow: hsl(147, 32%, 36%);
+   --primary-text: #1E2A24;
+   --text: #FFFFFF;
+   --secondary-text:  #6B776F;
+   --lable: #3F7A5A;
+   --softbg: linear-gradient(135deg, #EEF4EF, #F7F3EB);
+   --card-bg: #ffff;
+}
+.waheed{
+   --border: #d8aa2d ;
+   --shadow: hsl(281, 84%, 58%);
+   --primary-text: #0e6d3d;
+   --text: #9b6262;
+   --secondary-text:  #fdfdfd;
+   --lable: #98c5ac;
+   --softbg: linear-gradient(135deg, #14581f, #2c1f04);
+   --card-bg:#6e1515;
+}
+*{
+   box-sizing: border-box;
+   padding: 0;
+   margin: 0;
+}
+/* Step 2: body layout
+   - soft background (#EEF4EF → #F7F3EB)
+   - min-height: 100vh
+   - flex center the card
+   - font-family: Manrope
+   - color: #1E2A24
+*/
+body{
+   /* position: relative; */
+   background:linear-gradient(135deg, var(--softbg));
+    background-repeat: no-repeat;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+    font-family: 'Manrope', sans-serif;
+    color: var(--primary-text);
+    
+}
+.dark{
+   padding: 20px;
+   position: absolute;
+   border: none;
+   background: transparent;
+   top: 20px;
+   right: 20px;
+   z-index: 2;
+
+}
+.dark img{
+   width: 40px;
+
+
+}
+/* Step 3: style .recipe-card
+   - background: #FFFFFF
+   - width: about 340px
+   - border-radius
+   - soft shadow: rgba(30, 42, 36, 0.12)
+   - overflow: hidden
+*/
+main{
+   position: relative;
+   background: var(--card-bg);
+   width: 600px;
+   border-radius: 20px;
+   box-shadow: 0 40px 40px 20px rgba(30, 42, 36, 0.12);
+   overflow: hidden;
+   padding: 1.25rem;
+   
+}
+.countent{
+   display: flex;
+   flex-direction: column;
+   gap: 28px;
+}
+/* Step 4: style .photo
+   - width: 100%
+   - display: block
+   - keep it edge-to-edge at the top of the card
+*/
+.cpt{
+   /* width: 300px;
+   height: 300px; */
+   width: 100%;
+   display: block;
+   border-radius: 18px;
+   margin-bottom: 20px;
+}
+
+/* Step 5: add padding for the content under the photo
+   tip: wrap label/title/desc/meta/button in .content { padding: 1.25rem; }
+*/
+.info{
+   display: flex;
+   flex-direction: column;
+   gap: 16px;
+}
+/* Step 6: style .label
+   - color: #3F7A5A
+   - smaller uppercase or medium weight text
+*/
+h6{
+   color: var(--lable);
+   font-size: 20px;
+   font-weight: 280px;
+}
+/* Step 7: style the title (h1)
+   - font-family: Fraunces
+   - about 1.6rem
+   - font-weight: 700
+*/
+h1{
+   font-family: 'Fraunces', sans-serif;
+   font-size: 2.6rem;
+   font-weight: 700;
+}
+/* Step 8: style .desc
+   - color: #6B776F
+   - about 0.92rem
+   - line-height: 1.6–1.7
+*/
+.info p{
+   color: var(--smalltext);
+   font-size: 1.2rem;
+   line-height: 1.6;
+   font-weight: 200;
+   font-weight: 600;
+}
+/* Step 9: style .meta
+   - display: flex
+   - justify-content: space-between
+   - margin above/below
+*/
+.levels{
+   display: flex;
+   justify-content: space-between;
+
+
+}
+/* Step 10: style .meta-item
+   - display: flex
+   - align-items: center
+   - gap between icon and text
+   - smaller text color #6B776F
+*/
+.level{
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   font-size: 16px;
+}
+.levelfirstp{
+   font-weight: 800;
+   font-size: 20px;
+}
+.icon{
+   width: 50px;
+}
+/* Step 11: style the button
+   - width: 100%
+   - background: #1E2A24
+   - color: var
+   - padding
+   - border: none
+   - border-radius
+   - font-weight: 600
+*/
+a{
+   width: 100%;
+   background: var(--primary-text);
+   color: var(--text);
+   padding: 20px 195px;
+   border-radius: 18px;
+   font-weight: 600;
+   text-decoration: none;
+   font-size: 28px;
+}
+   
+
+/* Step 12: button hover
+   - slightly lift or lighten
+*/
+a{
+   transition: transform 1 ease-in-out, box-shadow 1 ease-in, border 1 ease-in-out;
+}
+
+a:hover{
+ transform: translateY(-8px);
+ border: 5px solid var(--border);
+ box-shadow: 0 18px 40px hsl(147, 32%, 36%);
+ transition-behavior: unset;
+}
+
+/* Step 13: compare with preview.jpg — keep all visible text in English */

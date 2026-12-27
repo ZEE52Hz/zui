@@ -1,0 +1,147 @@
+/* =========================================================
+   YOU WRITE ALL THE CSS
+   This file only has short notes. Fill every block yourself.
+   Look at preview.png while you work.
+   ========================================================= */
+
+* {
+  /* box-sizing, margin, padding */
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/*
+  body
+  - Outfit font
+  - page color #071614
+  - center the card
+*/
+
+body {
+  /* write base styles here */
+  font-family: Outfit, sans-serif;
+  background-color: #071614;
+  color: #B7CBC4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  
+}
+
+/*
+  .card
+  - background #12352F
+  - max-width ~380px
+  - rounded corners
+  - 2px border #7DFFC7
+  - overflow hidden for the top art
+*/
+
+.card {
+  /* write card styles here */
+  background: #12352F;
+  max-width: 380px;
+  border-radius: 20px;
+  border: 2px solid #7DFFC7;
+  overflow: hidden;
+}
+.content{
+  padding: 20px;
+}
+.ingredients, .steps {
+  line-height: 2;
+  margin-bottom: 10px;
+}
+ul, ol {
+  padding-left: 20px;
+}
+h3, .title p{
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #b8f25a;
+  font-weight: 450;
+ 
+}
+.title{
+  display: flex;
+justify-content: space-between;
+margin-bottom: 20px;
+}
+.title h1{
+  color: #7DFFC7;
+  font-weight: 600;
+}
+.art img {
+  /* width 100%, display block */
+}
+
+/*
+  .overline
+  - lime #B8F25A
+  - letter-spacing, uppercase, small
+*/
+
+.overline {
+}
+
+/*
+  h1 / .title
+  - Sora
+  - large
+  - mint #7DFFC7
+*/
+
+h1 {
+}
+
+/*
+  .meta .chip
+  - display: flex
+  - icon + label
+  - soft panel #0E2A25
+*/
+
+.meta {
+}
+
+.pills {
+  display: flex;
+gap: 20px;
+margin-bottom: 14px;
+}
+.pills p{
+  color: white;
+}
+.chip{
+  display: flex;
+  align-items: center;
+  background-color: #0E2A25;
+  padding: 6px 10px;
+  border-radius: 45px;
+  font-size: 14px;
+  gap: 6px;
+}
+
+.chip img {
+  /* width ~18px */
+}
+
+.section {
+  /* padding + spacing between ingredients / steps */
+}
+
+.section h2 {
+  /* small label, lime or mint */
+}
+
+ul,
+ol {
+  /* readable line height, left padding */
+}
+
+li {
+  /* soft text #B7CBC4, gap between items */
+}

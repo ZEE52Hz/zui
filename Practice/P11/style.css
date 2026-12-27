@@ -1,0 +1,163 @@
+/* =========================================================
+   YOU WRITE ALL THE CSS
+   This file only has short notes. Fill every block yourself.
+   Look at preview.png while you work.
+   ========================================================= */
+
+* {
+  /* box-sizing, margin, padding */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+  body
+  - Outfit font
+  - page color #07060B
+  - center the poster
+*/
+
+body {
+  /* write base styles here */
+  background-color: #07060B;
+  color: #FFFFFF;
+  font-family: outfit, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+/*
+  .poster
+  - background #12081C
+  - max-width ~360px
+  - rounded corners
+  - 2px border #FF4FD8
+  - padding, then overflow hidden for the stage art
+*/
+
+.poster {
+  /* write poster styles here */
+  background-color: #12081C;
+   border: 1px solid  #FF4FD8;
+  border-radius: 10px;
+  padding: 24px;
+  position: relative;
+  height: 600px;
+  max-width: 360px;
+  box-shadow:  0 20px 60px  rgba(255, 79, 216, 0.18);
+
+}
+
+.poster-header p{
+color: #5CE1FF;
+letter-spacing: 0.2em;
+font-size: 12px;
+padding-bottom: 8px;
+font-weight: 600;
+}
+.poster-header h1{
+  color: #FF4FD8;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 84px;
+  line-height: 0.8;
+  letter-spacing: 0.01em;
+  padding-bottom: 12px;
+}
+/*
+  .overline
+  - cyan #5CE1FF
+  - letter-spacing, uppercase, small
+*/
+
+.bolt{
+  width: 16px;
+  position: absolute;
+  top: 150px;
+  right: 150px;
+}
+.star{
+  width: 24px;
+  position: absolute;
+  top: 55px;
+  left: 300px;
+}
+.overline {
+  color: #C9C3D6;
+  font-size: 16px;
+  line-height: 1.5;
+  padding-bottom: 23px;
+}
+
+/*
+  h1
+  - Bebas Neue
+  - very large
+  - magenta #FF4FD8
+  - tight line-height
+*/
+
+h1 {
+}
+
+.tagline {
+  /* soft text #C9C3D6 */
+ 
+
+}
+
+/*
+  .meta .row
+  - display: flex
+  - icon + label
+*/
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.row img {
+  /* width ~22px */
+}
+
+.cta {
+  /* lime button #C8FF4D, dark text, flex icon + text */
+  background-color: #C8FF4D;
+  color: #07060B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 20px;
+
+}
+.cta:hover {
+  /* background-color: #; */
+  filter:brightness(1.1);
+
+}
+
+.stage-img {
+  /* width 100%, display block, sit at the bottom */
+  width: 100%;
+  display: block;
+
+  bottom: 0;
+}

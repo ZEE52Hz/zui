@@ -1,0 +1,207 @@
+:root {
+  /* write tokens here */
+   --bg: #0B1220;
+  --card: #152033;
+  --text: #EEF4FF;
+  --muted: #8FA0BC;
+  --accent: #5AD0FF;
+  --coral: #FF6B6B;
+  --line: #24324A;
+  --radius: 14px;
+  --hover: #5AD0FF;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+  Layout is ready. Colors below are temporary hard values.
+  Your job: move them into variables.
+*/
+
+body {
+  font-family: Outfit, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.logo {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.theme-btn {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: black;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.intro {
+  color:var(--muted);
+  margin-bottom: 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--hover);
+}
+
+.card img {
+  width: 64px;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  font-size: 18px;
+}
+
+.card p {
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.player {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.player > img {
+  width: 56px;
+}
+
+.meta {
+  flex: 1;
+  min-width: 160px;
+}
+
+.eyebrow {
+  color: var(--coral);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.meta p:last-child {
+  color: var(--muted);
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.play {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #041018;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 10px;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.play:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.play img {
+  width: 18px;
+}
+
+/* =========================================================
+   YOUR TURN — CSS variables
+   1. Define tokens on :root
+   2. Swap hard colors above to var(--name)
+   3. Add .theme-day with light values for the SAME names
+   ========================================================= */
+
+/*
+  Suggested night tokens:
+  --bg: #0B1220
+  --card: #152033
+  --text: #EEF4FF
+  --muted: #8FA0BC
+  --accent: #5AD0FF
+  --coral: #FF6B6B
+  --line: #24324A
+  --radius: 14px
+*/
+
+
+
+/*
+  Suggested day tokens:
+  --bg: #EEF3FA
+  --card: #FFFFFF
+  --text: #152033
+  --muted: #5C6B84
+  --accent: #1F7AE0
+  --coral: #E45757
+  --line: #D5DEEC
+*/
+
+.theme-day {
+  /* override the same names */
+  --bg: #f9f9fa;
+  --card: #5170a0;
+  --text: #152033;
+  --muted: #5C6B84;
+  --accent: #5AD0FF;
+  --coral: #E45757;
+  --line: #D5DEEC;
+  --hover:  #24324A;
+}
