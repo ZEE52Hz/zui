@@ -18,19 +18,19 @@
       <p class="logo">Gate Pass</p>
       <h1>Hold a seat</h1>
       <p class="intro">Fill the form. Every field has a label above it.</p>
-      <form class="form">
+      <form id="form" class="form">
         <div class="field">
           <label for="">Guest name</label>
-          <input placeholder="مینا خان" type="text" />
+          <input id="name" placeholder="مینا خان" type="text" />
         </div>
         <div class="row">
           <div class="field">
             <label for="">Email</label>
-            <input placeholder="mina@example.com" type="email" />
+            <input id="email" placeholder="mina@example.com" type="email" />
           </div>
           <div class="field">
             <label for="">Seat</label>
-            <select name="" id="">
+            <select name="" id="seat">
               <option value="">2</option>
               <option selected>3</option>
               <option value="">4</option>
@@ -46,7 +46,7 @@
           id="note"
         ></textarea> </div>
         <label class="check" for="">
-          <input type="checkbox" /> Email this pass instead</label
+          <input id="sendEmail" type="checkbox" /> Email this pass instead</label
         >
         <div class="btns">
         <button class="btn" type="submit">Hold my spot</button>
