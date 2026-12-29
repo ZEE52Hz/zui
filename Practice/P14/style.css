@@ -1,124 +1,138 @@
-/* =========================================================
-   YOU WRITE ALL THE CSS
-   This file only has short notes. Fill every block yourself.
-   Look at preview.png while you work.
-   ========================================================= */
+:root {
+  --bg: #071614;
+  --card: #12352F;
+  --panel: #0E2A25;
+  --mint: #7DFFC7;
+  --lime: #B8F25A;
+  --text: #B7CBC4;
+  --white: #FFFFFF;
+  --border: #7DFFC7;
+}
 
+.theme {
+  --bg: #F3F8F5;
+  --card: #FFFFFF;
+  --panel: #E7F1EC;
+
+  --mint: #176B50;
+  --lime: #638D19;
+
+  --text: #40574D;
+  --white: #FFFFFF;
+
+  --border: #7DFFC7;
+}
 * {
-  /* box-sizing, margin, padding */
   box-sizing: border-box;
   padding: 0;
   margin: 0;
 }
 
-/*
-  body
-  - Outfit font
-  - page color #071614
-  - center the card
-*/
-
 body {
-  /* write base styles here */
   font-family: Outfit, sans-serif;
-  background-color: #071614;
-  color: #B7CBC4;
+  background-color: var(--bg);
+  color: var(--text);
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  
+  position: relative;
 }
 
-/*
-  .card
-  - background #12352F
-  - max-width ~380px
-  - rounded corners
-  - 2px border #7DFFC7
-  - overflow hidden for the top art
-*/
+.theme img{
+  filter: invert();
+   width: 30px;
+  height: 30px;
+}
+.theme{
+  background: transparent;
+  position: absolute;
+ border: none;
+  top: 100px;
+  right: 100px;
+
+}
 
 .card {
-  /* write card styles here */
-  background: #12352F;
+  background: var(--card);
   max-width: 380px;
   border-radius: 20px;
-  border: 2px solid #7DFFC7;
+  border: 2px solid var(--border);
   overflow: hidden;
 }
-.content{
+
+.content {
   padding: 20px;
 }
-.ingredients, .steps {
+
+.ingredients,
+.steps {
   line-height: 2;
   margin-bottom: 10px;
 }
-ul, ol {
+
+ul,
+ol {
   padding-left: 20px;
 }
-h3, .title p{
+
+h3,
+.title p {
   font-size: 13px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #b8f25a;
+  color: var(--lime);
   font-weight: 450;
- 
 }
-.title{
+
+.title {
   display: flex;
-justify-content: space-between;
-margin-bottom: 20px;
+  justify-content: space-between;
+  margin-bottom: 20px;
 }
-.title h1{
-  color: #7DFFC7;
+
+.title h1 {
+  color: var(--mint);
   font-weight: 600;
 }
-.art img {
-  /* width 100%, display block */
-}
 
-/*
-  .overline
-  - lime #B8F25A
-  - letter-spacing, uppercase, small
-*/
+.art img {
+  width: 100%;
+  display: block;
+}
 
 .overline {
+  color: var(--lime);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 13px;
 }
-
-/*
-  h1 / .title
-  - Sora
-  - large
-  - mint #7DFFC7
-*/
 
 h1 {
+  color: var(--mint);
+  font-family: Sora, sans-serif;
 }
 
-/*
-  .meta .chip
-  - display: flex
-  - icon + label
-  - soft panel #0E2A25
-*/
-
 .meta {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 14px;
 }
 
 .pills {
   display: flex;
-gap: 20px;
-margin-bottom: 14px;
+  gap: 20px;
+  margin-bottom: 14px;
 }
-.pills p{
-  color: white;
+
+.pills p {
+  color: var(--white);
 }
-.chip{
+
+.chip {
   display: flex;
   align-items: center;
-  background-color: #0E2A25;
+  background-color: var(--panel);
   padding: 6px 10px;
   border-radius: 45px;
   font-size: 14px;
@@ -126,22 +140,24 @@ margin-bottom: 14px;
 }
 
 .chip img {
-  /* width ~18px */
+  width: 18px;
 }
 
 .section {
-  /* padding + spacing between ingredients / steps */
+  padding: 10px 0;
 }
 
 .section h2 {
-  /* small label, lime or mint */
+  color: var(--lime);
+  margin-bottom: 10px;
 }
 
 ul,
 ol {
-  /* readable line height, left padding */
+  line-height: 2;
+  padding-left: 20px;
 }
 
 li {
-  /* soft text #B7CBC4, gap between items */
+  color: var(--text);
 }
