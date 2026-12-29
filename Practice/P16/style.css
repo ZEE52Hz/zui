@@ -1,168 +1,149 @@
-/*
-  Project 3 — Product Card
-  Follow the steps below. Check colors/fonts in GUIDE.md
-*/
 
-
-/* Step 1: basic reset
-   * { margin: 0; box-sizing: border-box; }
-*/
-.root{
-   --bg: #ECEAE6;
-   --text: #2B2B2B;
-   --bg-card: #FFFFFF;
-   --h2-text: #105032;
-   --p-text: #464545;
-   --a-bg: #48435f;
-   --border:  rgb(223, 142, 154);
-   --hover-border: #a39ad8;
-   --box-shadow: #105032;
-}
-.theme{
-    --bg: #0f0b03;
-   --text: #2B2B2B;
-   --bg-card: #8a2e2e;
-   --h2-text: #365a49;
-   --p-text: #770909;
-   --a-bg: #48435f;
-   --border:  rgb(138, 78, 87);
-   --hover-border: #584f8b;
-   --box-shadow: #b3c5bd;
-}
-*{
-   box-sizing: border-box;
-   padding: 0;
-   margin: 0;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* Step 2: body layout
-   - background: #ECEAE6
-   - min-height: 100vh
-   - flex center the card
-   - font-family: Poppins
-   - color: #2B2B2B
-*/
-body{
-   background-color: var(--bg);
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   min-height: 100vh;
-   color: var(--text);
+/* Step 2: Light theme variables */
+:root {
+    --bg: #ECEAE6;
+    --text: #2B2B2B;
+    --bg-card: #FFFFFF;
+    --h2-text: #105032;
+    --p-text: #464545;
+    --a-bg: #48435f;
+    --border: rgb(223, 142, 154);
+    --hover-border: #a39ad8;
+    --box-shadow: #105032;
 }
 
-/* Step 3: style .product-card
-   - background: #FFFFFF
-   - width: 300px–340px
-   - border-radius
-   - soft shadow
-   - overflow: hidden (so image corners match the card)
-*/
-main{
-   display: flex;
-   flex-direction: column;
-   align-items: center;
-   width: 500px;
-   border-radius: 18px;
-   box-shadow:  40px 40px 70px  rgba(3, 3, 3, 0.336);
-background-color: var(--bg-card);
+/* Step 3: Dark theme variables */
+.theme {
+    --bg: #181A19;
+    --text: #F1F1F1;
+    --bg-card: #252927;
+    --h2-text: #6BCB91;
+    --p-text: #C4C9C5;
+    --a-bg: #625B82;
+    --border: #625B82;
+    --hover-border: #A39AD8;
+    --box-shadow: #000000;
+    .switch img{
+      filter: invert();
+    }
+    .switch{
+      background: transparent;
+    }
 }
-/* Step 4: style .media
-   - background: #F3EEE6
-   - make the image fill the top area
-*/
-img{
-   width: 100%;
-   height: 45vh;
-   object-fit: cover;
 
+/* Step 4: Body layout */
+body {
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    position: relative;
+    transition: background 0.25s ease;
 }
-.img{
-   position: relative;
-   overflow: hidden;
+
+.switch img{
+width: 30px;
+height: 30px;
+}
+
+.switch{
+   border: none;
+   position: absolute;
+   top: 100px;
+   right: 100px;
+}
+
+/* Step 5: Product card */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: var(--bg-card);
+    box-shadow: 0 15px 35px var(--box-shadow);
+}
+
+/* Step 6: Product image */
+.img {
+    position: relative;
+    
+    width: 100%;
+    background-color: var(--bg);
+}
+
+img {
+    width: 100%;
+    height: 45vh;
+    object-fit: cover;
+    display: block;
+}
+
+/* Step 7: Text content */
+.text {
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
     width: 100%;
 }
-/* Step 5: style the product image
-   - width: 100%
-   - display: block
-*/
 
-/* Step 6: add padding for the text block under the image
-   tip: wrap text+button in .content, or pad h2/p/button carefully
-*/
-.text{
-   font-family: 'poppins';
-   padding: 20px;
-   
-   width: 100%;
+.text .info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
-.text .info{
-display: flex;
-   flex-direction: column;
-   /* gap: 10px; */
-}
-/* Step 7: style the product name (h2)
-   - font-size: about 1.25rem
-   - font-weight: 700
-*/
-h1{
-   font-size: 30px;
-   font-weight: 600;
-   
-}
-/* Step 8: style .price
-   - color: #1B7A4E
-   - font-weight: 700
-   - font-size: about 1.1rem
-*/
-h2{
-   color: var(--h2-text);
-   font-weight: 600;
-   font-size: 2.1rem;
-}
-/* Step 9: style .desc
-   - color: #7A7A7A
-   - font-size: about 0.9rem
-   - line-height: comfortable
-*/
-p{
-   color: var(--p-text);
-   font-size: 1.2rem;
-   margin-bottom: 10px;
-}
-/* Step 10: style the button
-   - width: 100%
-   - background: #2B2B2B
-   - color: #FFFFFF
-   - padding
-   - border: none
-   - border-radius
-   - font-weight: 600
-   - cursor: pointer
-*/
-a{
-   background-color: var(--a-bg);
-   color: var();
-   width: 100%;
-   padding: 10px;
-   display: flex;
-   justify-content: center;
-   text-decoration: none;
-   font-size: 24px;
-   border-radius: 10px;
-   margin-bottom: 10px;
-border: 5px solid rgb(223, 142, 154);
-}
-a{
-   transition: transform 0.25 ease, box-shadow 0.25 ease, border-color 0.25 ease; 
-}
-a:hover{
-transform: translateY(5px);
-border-color: #a39ad8;
-box-shadow: 10px  #105032;
-}
-/* Step 11: button hover
-   - slightly lighter background or translateY(-2px)
-*/
 
-/* Step 12: compare with preview.jpg and refine spacing */
+/* Step 8: Product name */
+h1 {
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* Step 9: Product price */
+h2 {
+    color: var(--h2-text);
+    font-weight: 600;
+    font-size: 2.1rem;
+}
+
+/* Step 10: Product description */
+p {
+    color: var(--p-text);
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* Step 11: Button */
+a {
+    background-color: var(--a-bg);
+    color: #FFFFFF;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 24px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 5px solid var(--border);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+/* Step 12: Button hover */
+a:hover {
+    transform: translateY(-2px);
+    border-color: var(--hover-border);
+    box-shadow: 0 5px 15px var(--box-shadow);
+}
